@@ -1,0 +1,193 @@
+/* Universal Selector */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body Styling */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#FFDAB9,#FFF5EE);
+}
+
+/* Header */
+header{
+    background-color:#ffb38a;
+    padding:20px;
+}
+
+/* Navigation */
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+    padding:10px;
+}
+
+nav a:hover{
+    color:red;
+}
+
+nav a:active{
+    color:blue;
+}
+
+nav a:visited{
+    color:purple;
+}
+
+/* Section Styling */
+section{
+    margin-top:40px;
+    padding:20px;
+}
+
+/* h2 Styling */
+h2{
+    background:linear-gradient(to right,#ff9966,#ff5e62);
+    color:white;
+    padding:10px;
+    border-radius:5px;
+    margin-bottom:15px;
+}
+
+/* Welcome Banner */
+#welcomeBanner{
+    background-color:rgba(173,216,230,0.8);
+    padding:15px;
+    border-radius:8px;
+}
+
+/* Highlight Class */
+.highlight{
+    background-color:yellow;
+    font-weight:bold;
+    padding:5px;
+}
+
+/* Grouping Selector */
+h3,p{
+    line-height:1.6;
+}
+
+/* Gallery Images */
+.eventImage{
+    width:200px;
+    height:150px;
+    border:3px solid black;
+    border-radius:10px;
+}
+
+.eventImage:hover{
+    transform:scale(1.05);
+}
+
+/* Table Styling */
+table{
+    border-collapse:collapse;
+    margin:auto;
+}
+
+td{
+    border:1px solid gray;
+    padding:10px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background-color:#ffe4d6;
+}
+
+/* Form Styling */
+form{
+    border:2px solid gray;
+    padding:20px;
+    width:500px;
+    background-color:white;
+    border-radius:10px;
+}
+
+input,
+select,
+textarea{
+    padding:8px;
+    width:100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:2px solid orange;
+}
+
+/* Buttons */
+button,
+input[type="submit"]{
+    background-color:#ff9966;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover,
+input[type="submit"]:hover{
+    background-color:#ff5e62;
+}
+
+/* Video */
+video{
+    border:3px solid gray;
+    border-radius:10px;
+}
+
+/* Footer */
+footer{
+    background-color:#ffb38a;
+    padding:15px;
+    margin-top:30px;
+}
+
+/* Multi-column Section */
+.news{
+    column-count:2;
+    column-gap:30px;
+    column-rule:1px solid gray;
+    text-align:justify;
+}
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    .eventImage{
+        width:120px;
+        height:100px;
+    }
+
+    form{
+        width:90%;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+
+    table{
+        width:100%;
+    }
+}
